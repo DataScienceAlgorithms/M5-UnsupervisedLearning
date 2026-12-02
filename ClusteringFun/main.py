@@ -1,5 +1,6 @@
 
 import random
+import numpy as np
 
 header = ["height(cm)", "weight(kg)"]
 
